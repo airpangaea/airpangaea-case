@@ -38,18 +38,19 @@ APPROVED_CHANGES = {
          'TOMODACHIプログラムを実施した記録。">',
          'TOMODACHIプログラムを提供しました。">'),
         # 2026-10-18 指示（SEO）：<head> に canonical と、日英の対応を示す hreflang を追加
+        # 2026-12-02 指示（SEO）：x-default を英語版にそろえる
         ('<head> に canonical・hreflang を追加',
          'TOMODACHIプログラムを提供しました。">\n<link rel="preconnect"',
          'TOMODACHIプログラムを提供しました。">\n'
          '<link rel="canonical" href="https://case.airpangaea.com/tokushima-kita-2025/">\n'
          '<link rel="alternate" hreflang="ja" href="https://case.airpangaea.com/tokushima-kita-2025/">\n'
          '<link rel="alternate" hreflang="en" href="https://case.airpangaea.com/en/tokushima-kita-2025/">\n'
-         '<link rel="alternate" hreflang="x-default" href="https://case.airpangaea.com/tokushima-kita-2025/">\n'
+         '<link rel="alternate" hreflang="x-default" href="https://case.airpangaea.com/en/tokushima-kita-2025/">\n'
          '<link rel="preconnect"'),
         # 2026-10-27 指示（SNS 共有）：<head> に SNS 共有用のタグ（og:・twitter:）を追加。画像は事例のカード写真
         ('<head> に SNS 共有用のタグを追加',
-         '<link rel="alternate" hreflang="x-default" href="https://case.airpangaea.com/tokushima-kita-2025/">\n<link rel="preconnect"',
-         '<link rel="alternate" hreflang="x-default" href="https://case.airpangaea.com/tokushima-kita-2025/">\n'
+         '<link rel="alternate" hreflang="x-default" href="https://case.airpangaea.com/en/tokushima-kita-2025/">\n<link rel="preconnect"',
+         '<link rel="alternate" hreflang="x-default" href="https://case.airpangaea.com/en/tokushima-kita-2025/">\n'
          '<meta property="og:type" content="article">\n'
          '<meta property="og:site_name" content="AirPangaea">\n'
          '<meta property="og:title" content="徳島県立徳島北高等学校 × MA Pembangunan UIN Jakarta">\n'

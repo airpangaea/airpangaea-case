@@ -444,12 +444,12 @@ def og_tags(lang, slug, title, description, image):
 
 
 def head_links(lang, slug=None, og=None):
-    """<head> に置く canonical と、日英がそろうページの hreflang（x-default は日本語版）、SNS 用のタグ"""
+    """<head> に置く canonical と、日英がそろうページの hreflang（x-default は英語版）、SNS 用のタグ"""
     links = [f'<link rel="canonical" href="{BASE_URL}{page_path(lang, slug)}">']
     versions = [code for code in CHROME if has_version(code, slug)]
     if len(versions) > 1:
         links += [f'<link rel="alternate" hreflang="{code}" href="{BASE_URL}{page_path(code, slug)}">' for code in versions]
-        links.append(f'<link rel="alternate" hreflang="x-default" href="{BASE_URL}{page_path("ja", slug)}">')
+        links.append(f'<link rel="alternate" hreflang="x-default" href="{BASE_URL}{page_path("en", slug)}">')
     if og:
         links += og_tags(lang, slug, **og)
     return ''.join('\n' + link for link in links)
